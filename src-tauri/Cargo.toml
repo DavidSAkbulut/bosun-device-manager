@@ -5,7 +5,7 @@ description = "Bosun Device Manager - devices and drivers for Windows, Linux and
 authors = ["smyrna-pergamum"]
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/smyrna-pergamum/bosun-device-manager"
+repository = "https://github.com/DavidSAkbulut/bosun-device-manager"
 rust-version = "1.77"
 
 [lib]

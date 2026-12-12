@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/bosun-device-manager/releases/latest"><b>⬇ Download the latest release</b></a> ·
+  <a href="https://github.com/DavidSAkbulut/bosun-device-manager/releases/latest"><b>⬇ Download the latest release</b></a> ·
   <a href="#features">Features</a> ·
   <a href="#platform-support">Platform support</a> ·
   <a href="#building-from-source">Build</a> ·
@@ -18,21 +18,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/bosun-device-manager/actions/workflows/build.yml"><img src="https://github.com/smyrna-pergamum/bosun-device-manager/actions/workflows/build.yml/badge.svg" alt="Build status" /></a>
+  <a href="https://github.com/DavidSAkbulut/bosun-device-manager/actions/workflows/build.yml"><img src="https://github.com/DavidSAkbulut/bosun-device-manager/actions/workflows/build.yml/badge.svg" alt="Build status" /></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" />
   <img src="https://img.shields.io/badge/Tauri-2-24c8db" alt="Tauri 2" />
   <img src="https://img.shields.io/badge/Rust-stable-orange" alt="Rust" />
 </p>
 
 On a ship, the **bosun** looks after the gear: rigging, tackle and every piece of equipment on deck. Bosun does the same for a computer. It is part of a family of system tools with
-[Bridge Computer Management](https://github.com/smyrna-pergamum/bridge-computer-management) and
-[Binnacle Resource Manager](https://github.com/smyrna-pergamum/binnacle-resource-manager), and shares their look.
+[Bridge Computer Management](https://github.com/DavidSAkbulut/bridge-computer-management) and
+[Binnacle Resource Manager](https://github.com/DavidSAkbulut/binnacle-resource-manager), and shares their look.
 
 ![Devices by type, with the properties of a graphics card](docs/screenshots/by-type-dark.png)
 
 ## Download
 
-Get the files from **[Releases → latest](https://github.com/smyrna-pergamum/bosun-device-manager/releases/latest)**:
+Get the files from **[Releases → latest](https://github.com/DavidSAkbulut/bosun-device-manager/releases/latest)**:
 
 | Platform | Package |
 |---|---|
@@ -84,7 +84,7 @@ Every release has a `SHA256SUMS.txt`. The builds are not code-signed: Windows Sm
 Requirements: **Node.js 20+**, **Rust (stable)** and the [Tauri 2 prerequisites](https://tauri.app/start/prerequisites/) for your OS (WebView2 on Windows, `libwebkit2gtk-4.1-dev` on Linux, Xcode command-line tools on macOS).
 
 ```bash
-git clone https://github.com/smyrna-pergamum/bosun-device-manager.git
+git clone https://github.com/DavidSAkbulut/bosun-device-manager.git
 cd bosun-device-manager
 npm ci
 

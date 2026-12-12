@@ -5,7 +5,7 @@
   "description": "Bosun Device Manager - devices and drivers for Windows, Linux and macOS",
   "type": "module",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/smyrna-pergamum/bosun-device-manager.git" },
+  "repository": { "type": "git", "url": "https://github.com/DavidSAkbulut/bosun-device-manager.git" },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
